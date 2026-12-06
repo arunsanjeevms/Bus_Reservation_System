@@ -1,4 +1,5 @@
 <?php
+    require '_admin-check.php';
     require '_functions.php';
 
     $conn = db_connect();
